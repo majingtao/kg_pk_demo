@@ -1,0 +1,5 @@
+{
+  "name": "Shanghai Parker Factory Dashboard",
+  "description": "A high-end digital factory cockpit for Shanghai Parker Factory to monitor order delivery, production efficiency, equipment status, and quality control in real-time.",
+  "requestFramePermissions": []
+}
